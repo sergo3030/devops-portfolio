@@ -1,4 +1,4 @@
-﻿name: plan
+name: plan
 
 # `tofu plan` of the bootstrap and prod roots on pull requests, through the read-only
 # portfolio-plan role. No stored credentials: the job trades its short-lived GitHub
@@ -51,7 +51,7 @@ jobs:
           tofu_wrapper: false
 
       - name: Assume the plan role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           # A secret on purpose: GitHub masks it everywhere in the public logs.
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/portfolio-plan
